@@ -138,9 +138,9 @@
   <br><br>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-light.svg?v=4">
-    <img alt="Neon GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-light.svg?v=5">
+    <img alt="Neon GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg?v=5" width="100%">
   </picture>
 </div>
 
