@@ -105,15 +105,15 @@
 <div align="center">
   <p><strong>AI / ML, Scientific Computing &amp; Backend Languages</strong></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,pytorch,tensorflow,fastapi,nodejs,bash&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,pytorch,tensorflow,fastapi,nodejs,bash&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cts%2Cjs%2Ccpp%2Cpytorch%2Ctensorflow%2Cfastapi%2Cnodejs%2Cbash&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cts%2Cjs%2Ccpp%2Cpytorch%2Ctensorflow%2Cfastapi%2Cnodejs%2Cbash&theme=light">
     <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,pytorch,tensorflow,fastapi,nodejs,bash&theme=dark" alt="AI/ML &amp; Backend Stack">
   </picture>
 
   <p><strong>Web, Mobile, Cloud Infrastructure &amp; DevOps</strong></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,kotlin,aws,azure,gcp,docker,kubernetes,terraform,githubactions,jenkins,postgres,sqlite,redis,linux&perline=9&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,kotlin,aws,azure,gcp,docker,kubernetes,terraform,githubactions,jenkins,postgres,sqlite,redis,linux&perline=9&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Ckotlin%2Caws%2Cazure%2Cgcp%2Cdocker%2Ckubernetes%2Cterraform%2Cgithubactions%2Cjenkins%2Cpostgres%2Csqlite%2Credis%2Clinux&perline=9&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Ckotlin%2Caws%2Cazure%2Cgcp%2Cdocker%2Ckubernetes%2Cterraform%2Cgithubactions%2Cjenkins%2Cpostgres%2Csqlite%2Credis%2Clinux&perline=9&theme=light">
     <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,kotlin,aws,azure,gcp,docker,kubernetes,terraform,githubactions,jenkins,postgres,sqlite,redis,linux&perline=9&theme=dark" alt="Web, Cloud &amp; DevOps Stack">
   </picture>
 </div>
@@ -138,9 +138,9 @@
   <br><br>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-light.svg">
-    <img alt="Neon GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-light.svg?v=4">
+    <img alt="Neon GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg?v=4" width="100%">
   </picture>
 </div>
 
