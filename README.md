@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://priyeshskulkarni.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-      <img alt="Priyesh Shailesh Kulkarni — AI/ML Engineer, Full-Stack & Cloud/DevOps Developer, Ph.D. Researcher (CS)" src="./assets/banner-dark.svg" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2">
+      <img alt="Priyesh Shailesh Kulkarni — AI/ML Engineer, Full-Stack &amp; Cloud/DevOps Developer, Ph.D. Researcher (CS)" src="./assets/banner-dark.svg?v=2" width="100%">
     </picture>
   </a>
 
@@ -20,9 +20,9 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg">
-  <img alt="Core Engineering Streams" src="./assets/pillars-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg?v=2">
+  <img alt="Core Engineering Streams" src="./assets/pillars-dark.svg?v=2" width="100%">
 </picture>
 
 ---
