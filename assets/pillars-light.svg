@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="Core Engineering Domains: Healthcare Web, AI & Security, Scientific & Energy ML, Cloud & DevOps">
+  <!-- Card 1 -->
+  <rect x="0.6" y="1.6" width="212.8" height="116.8" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="16" y="1.6" width="52" height="3.2" rx="1.6" fill="#0284C7"/>
+  <text x="16" y="28" fill="#0284C7" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9">01 · HEALTHCARE WEB</text>
+  <text x="16" y="51" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">2-Side Clinic Suites</text>
+  <text x="16" y="72" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11">MH Bill 2026 &amp; DPDP Act 2023</text>
+  <text x="16" y="89" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="10.5">WCAG AA · Offline QR · Trilingual</text>
+  <text x="16" y="106" fill="#0369A1" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">SevaTirth Polyclinic Live →</text>
+
+  <!-- Card 2 -->
+  <rect x="228.6" y="1.6" width="212.8" height="116.8" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="244" y="1.6" width="52" height="3.2" rx="1.6" fill="#0284C7"/>
+  <text x="244" y="28" fill="#0284C7" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9">02 · AI &amp; APP SECURITY</text>
+  <text x="244" y="51" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Agents &amp; Code Audits</text>
+  <text x="244" y="72" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11">Static AST &amp; Prompt Safety</text>
+  <text x="244" y="89" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="10.5">LLMs · RAG · Voice AI · FastAPI</text>
+  <text x="244" y="106" fill="#0369A1" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">shipcheck (Zero-Dep) →</text>
+
+  <!-- Card 3 -->
+  <rect x="456.6" y="1.6" width="212.8" height="116.8" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="472" y="1.6" width="52" height="3.2" rx="1.6" fill="#0284C7"/>
+  <text x="472" y="28" fill="#0284C7" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9">03 · SCIENTIFIC ML</text>
+  <text x="472" y="51" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Physics-Informed AI</text>
+  <text x="472" y="72" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11">Drilling Rheology &amp; Energy</text>
+  <text x="472" y="89" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="10.5">PyTorch · SciPy · XGBoost · UQ</text>
+  <text x="472" y="106" fill="#0369A1" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">MIT-WPU Ph.D. Research →</text>
+
+  <!-- Card 4 -->
+  <rect x="684.6" y="1.6" width="214.8" height="116.8" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="700" y="1.6" width="52" height="3.2" rx="1.6" fill="#0284C7"/>
+  <text x="700" y="28" fill="#0284C7" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9">04 · CLOUD &amp; DEVOPS</text>
+  <text x="700" y="51" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Production Delivery</text>
+  <text x="700" y="72" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="11">AWS · Docker · Kubernetes</text>
+  <text x="700" y="89" fill="#475569" font-family="'Segoe UI', sans-serif" font-size="10.5">Terraform · GitHub Actions · CI</text>
+  <text x="700" y="106" fill="#0369A1" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">AWS Certified · MLOps →</text>
+</svg>
