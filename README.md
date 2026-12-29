@@ -1,98 +1,222 @@
 <div align="center">
   <a href="https://priyeshskulkarni.github.io/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2">
-      <img alt="Priyesh Shailesh Kulkarni — AI/ML Engineer, Full-Stack &amp; Cloud/DevOps Developer, Ph.D. Researcher (CS)" src="./assets/banner-dark.svg?v=2" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=3">
+      <img alt="Priyesh Shailesh Kulkarni — AI/ML, Full-Stack &amp; Cloud/DevOps Engineer, Ph.D. Scholar (CS)" src="./assets/banner-dark.svg?v=3" width="100%">
     </picture>
   </a>
 
   <br><br>
 
-  <a href="https://priyeshskulkarni.github.io/"><img src="https://img.shields.io/badge/Portfolio-priyeshskulkarni.github.io-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Website"></a>
-  <a href="https://priyeshskulkarni.github.io/sevatirth/"><img src="https://img.shields.io/badge/Live%20Demo-SevaTirth%20Polyclinic-3B6E75?style=for-the-badge&logo=heart&logoColor=white" alt="SevaTirth Polyclinic Live Demo"></a>
-  <a href="https://priyeshskulkarni.github.io/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-ATS%20PDF-0F172A?style=for-the-badge&logo=readthedocs&logoColor=38BDF8" alt="Download ATS Resume PDF"></a>
-  <a href="https://www.linkedin.com/in/priyeshskulkarni/"><img src="https://img.shields.io/badge/LinkedIn-priyeshskulkarni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://orcid.org/0009-0008-4571-3844"><img src="https://img.shields.io/badge/ORCID-0009--0008--4571--3844-A6CE39?style=for-the-badge&logo=orcid&logoColor=0F172A" alt="ORCID"></a>
-  <a href="mailto:te.priyesh@gmail.com"><img src="https://img.shields.io/badge/Email-te.priyesh%40gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"></a>
+  <a href="https://priyeshskulkarni.github.io/"><img src="https://img.shields.io/badge/Portfolio-priyeshskulkarni.github.io-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=050914" alt="Portfolio Website"></a>
+  <a href="https://priyeshskulkarni.github.io/sevatirth/"><img src="https://img.shields.io/badge/Live%20Demo-SevaTirth%20Polyclinic-10B981?style=for-the-badge&logo=heart&logoColor=050914" alt="SevaTirth Polyclinic Live Demo"></a>
+  <a href="https://priyeshskulkarni.github.io/assets/resume.pdf"><img src="https://img.shields.io/badge/Resume-ATS%20PDF-A855F7?style=for-the-badge&logo=readthedocs&logoColor=FFFFFF" alt="Download ATS Resume PDF"></a>
+  <a href="https://www.linkedin.com/in/priyeshskulkarni/"><img src="https://img.shields.io/badge/LinkedIn-priyeshskulkarni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0009-0008-4571-3844"><img src="https://img.shields.io/badge/ORCID-0009--0008--4571--3844-A6CE39?style=for-the-badge&logo=orcid&logoColor=050914" alt="ORCID"></a>
+  <a href="mailto:te.priyesh@gmail.com"><img src="https://img.shields.io/badge/Email-te.priyesh%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=00F5FF" alt="Email"></a>
 </div>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg?v=2">
-  <img alt="Core Engineering Streams" src="./assets/pillars-dark.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg?v=3">
+  <img alt="Priyesh Kulkarni CLI Profile Readout" src="./assets/terminal-dark.svg?v=3" width="100%">
 </picture>
 
----
+<br><br>
 
-### Featured Systems & Live Work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pillars-light.svg?v=3">
+  <img alt="Core Engineering Streams" src="./assets/pillars-dark.svg?v=3" width="100%">
+</picture>
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=3">
+  <img alt="" src="./assets/divider-dark.svg?v=3" width="100%">
+</picture>
+
+### Live Visual Showcase (Click Any Screen to Launch)
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
+      <a href="https://priyeshskulkarni.github.io/sevatirth/">
+        <img src="./assets/preview-sevatirth.png" alt="SevaTirth Polyclinic 2-Side Clinic Suite Live Preview" width="100%">
+      </a>
+      <br>
       <strong><a href="https://priyeshskulkarni.github.io/sevatirth/">SevaTirth Polyclinic — 2-Side Clinic Suite</a></strong><br>
-      <sub><code>HTML5</code> · <code>CSS3</code> · <code>Vanilla JS</code> · <code>WCAG 2.1 AA</code> · <code>Offline SVG QR</code> · <code>EN / मराठी / हिंदी</code></sub>
-      <p>Full Patient Portal + Staff &amp; Doctor Desk built for the <strong>Maharashtra Clinical Establishments Bill 2026</strong> &amp; <strong>DPDP Act 2023</strong>. Includes A–Z care finder, Clause 11 HTML rates, itemised bill estimator, doctor NMC/MMC QR verification, live OPD queue tracking, Doctor Consultation Window, Day/Night themes, and full trilingual switching.</p>
-      <a href="https://priyeshskulkarni.github.io/sevatirth/">Live 2-Side Demo</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/healthcare.html">Compliance Guide</a> &nbsp;·&nbsp; <a href="https://github.com/priyeshskulkarni/priyeshskulkarni.github.io">Source</a>
+      <sub><code>MH Bill 2026</code> · <code>DPDP Act 2023</code> · <code>WCAG AA</code> · <code>Offline SVG QR</code> · <code>EN / मराठी / हिंदी</code></sub><br>
+      <a href="https://priyeshskulkarni.github.io/sevatirth/">Live 2-Side App</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/healthcare.html">Compliance Guide</a> &nbsp;·&nbsp; <a href="https://github.com/priyeshskulkarni/priyeshskulkarni.github.io">Source</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/priyeshskulkarni/shipcheck">
+        <img src="./assets/preview-shipcheck.png" alt="shipcheck Static Security & AI-Code Auditor Live Preview" width="100%">
+      </a>
+      <br>
       <strong><a href="https://github.com/priyeshskulkarni/shipcheck">shipcheck — Static Production &amp; AI-Code Auditor</a></strong><br>
-      <sub><code>Python 3.12 Stdlib</code> · <code>AST Analysis</code> · <code>Zero Dependencies</code> · <code>GitHub Actions CI</code></sub>
-      <p>Zero-dependency CLI &amp; library that audits local repos or GitHub URLs in seconds for committed credentials, unsafe <code>eval/exec</code>, prompt-injection interpolation, unguarded LLM JSON parsing, and production hygiene gaps — backed by 27/27 automated tests and 100/100 self-audit score.</p>
-      <a href="https://github.com/priyeshskulkarni/shipcheck">Repository</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/#work">In-Browser Demo</a>
+      <sub><code>Python 3.12 Stdlib</code> · <code>Zero Dependencies</code> · <code>AST Security</code> · <code>27/27 Tests</code></sub><br>
+      <a href="https://github.com/priyeshskulkarni/shipcheck">Repository</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/#work">In-Browser Sandbox</a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/priyeshskulkarni/physics-informed-drilling-ml">Physics-Informed Drilling ML Framework</a></strong><br>
-      <sub><code>Python</code> · <code>SciPy</code> · <code>PyTorch</code> · <code>Navier–Stokes Constraints</code> · <code>CITATION.cff</code></sub>
-      <p>Real-time drilling-fluid rheology prediction framework combining sensor telemetry with multiphysics Navier–Stokes constraints, designed for reproducible cross-experimental generalisation and uncertainty analysis in petroleum &amp; energy engineering.</p>
-      <a href="https://github.com/priyeshskulkarni/physics-informed-drilling-ml">Repository &amp; Citation</a>
+    <td width="50%" align="center" valign="top">
+      <a href="https://priyeshskulkarni.github.io/">
+        <img src="./assets/preview-portfolio.png" alt="Priyesh Kulkarni Interactive Portfolio & Ask Nova Preview" width="100%">
+      </a>
+      <br>
+      <strong><a href="https://priyeshskulkarni.github.io/">Engineering Portfolio &amp; Trilingual Ask Nova</a></strong><br>
+      <sub><code>Strict CSP</code> · <code>WebP Lazy Load</code> · <code>View Transitions</code> · <code>Voice AI &amp; ROP Sandboxes</code></sub><br>
+      <a href="https://priyeshskulkarni.github.io/">Visit Website</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/assets/resume.pdf">ATS Resume PDF</a>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://priyeshskulkarni.github.io/">Engineering Portfolio &amp; Ask Nova (Trilingual)</a></strong><br>
-      <sub><code>Static HTTPS</code> · <code>Strict CSP</code> · <code>WebP Lazy Load</code> · <code>View Transitions</code> · <code>EN / MR / HI</code></sub>
-      <p>Fast, security-hardened personal engineering platform featuring live browser sandboxes (static auditor, Twilio ConversationRelay Voice AI simulator, drilling ROP explorer), custom sky-blue navigation cursor, and the zero-cost trilingual <strong>Ask Nova</strong> assistant.</p>
-      <a href="https://priyeshskulkarni.github.io/">Visit Portfolio</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/assets/resume.pdf">ATS Resume PDF</a>
+      <br>
+      <strong>Scientific ML, Energy &amp; Systems Engineering Suite</strong><br>
+      <sub>All production-structured Python packages with CLI, unit tests &amp; GitHub Actions CI</sub>
+      <ul>
+        <li><a href="https://github.com/priyeshskulkarni/physics-informed-drilling-ml"><strong>physics-informed-drilling-ml</strong></a> — Real-time drilling fluid rheology (Navier–Stokes constraints)</li>
+        <li><a href="https://github.com/priyeshskulkarni/ROP-Prediction-ML"><strong>ROP-Prediction-ML</strong></a> — Bourgoyne–Young physics-guided Rate of Penetration optimizer</li>
+        <li><a href="https://github.com/priyeshskulkarni/Well-Log-ML-Interpretation"><strong>Well-Log-ML-Interpretation</strong></a> — Archie Sw, Larionov Vsh &amp; petrophysical facies classifier</li>
+        <li><a href="https://github.com/priyeshskulkarni/Reservoir-AI-Analytics"><strong>Reservoir-AI-Analytics</strong></a> — Arps DCA &amp; Monte Carlo P10/P50/P90 EUR engine</li>
+        <li><a href="https://github.com/priyeshskulkarni/Oilfield-Equipment-Failure-Prediction"><strong>Oilfield-Equipment-Failure-Prediction</strong></a> — ESP &amp; mud-pump sensor anomaly &amp; RUL scoring</li>
+        <li><a href="https://github.com/priyeshskulkarni/Oil-Gas-Production-Prediction"><strong>Oil-Gas-Production-Prediction</strong></a> — Walk-forward multi-well production &amp; choke forecaster</li>
+        <li><a href="https://github.com/priyeshskulkarni/AI-Drilling-Fluid-Analytics"><strong>AI-Drilling-Fluid-Analytics</strong></a> — Fann viscometer Bingham/Power-Law/Herschel–Bulkley &amp; ECD</li>
+        <li><a href="https://github.com/priyeshskulkarni/abc"><strong>abc</strong></a> — Algorithms, Benchmarks &amp; Cloud resilience lab (LRU, Token Bucket, Circuit Breaker)</li>
+      </ul>
     </td>
   </tr>
 </table>
 
----
+<br>
 
-### Core Technical Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=3">
+  <img alt="" src="./assets/divider-dark.svg?v=3" width="100%">
+</picture>
 
-| Domain | Technologies & Standards |
-| :--- | :--- |
-| **Languages & APIs** | `Python` `Java` `TypeScript` `JavaScript` `C` `C++` `SQL` `Bash` `PowerShell` `FastAPI` `Node.js` `REST APIs` |
-| **AI, ML & Scientific** | `PyTorch` `TensorFlow` `scikit-learn` `XGBoost` `LightGBM` `NumPy` `Pandas` `SciPy` `CNN / LSTM / GRU` `Physics-Informed ML` `LLMs` `RAG` `AI Agents` `Voice AI (Twilio ConversationRelay)` |
-| **Web, Mobile & Healthcare** | `HTML5` `CSS3` `React` `Next.js` `Tailwind CSS` `Kotlin` `Android` `WCAG 2.1 AA` `Technical SEO` `JSON-LD` `ISO-18004 SVG QR` `MH Bill 2026 & DPDP 2023` |
-| **Cloud, DevOps & Data** | `AWS (EC2, S3, IAM, RDS, VPC, CloudWatch, SQS)` `Azure` `GCP` `Docker` `Kubernetes` `Terraform` `Ansible` `GitHub Actions` `Jenkins` `MLflow` `Prometheus` `Grafana` `PostgreSQL` `SQLite` `Redis` `Linux` |
-
----
-
-### Research, Industry & Credentials
-
-- **Junior Research Fellow (JRF) & Ph.D. Scholar (Computer Science)** — *MIT World Peace University (MIT-WPU), Pune* (`Feb 2026 – Present`) — Scientific ML & multiphysics-informed computational modelling for drilling-fluid rheology, CCS, porous media, and energy systems; CS lectures & labs.
-- **DevOps Engineer (Part-Time)** — *Nexidex Info-Designs Pvt. Ltd.* (`May 2023 – Jul 2025`) — GitHub Actions & Jenkins CI/CD, Docker, Kubernetes, AWS, Terraform, Ansible, Prometheus & Grafana.
-- **Assistant Professor (AI & ML) & IT Infrastructure Support** — *MIT-WPU, Dept. of Petroleum Engineering* (`Jun 2023 – Aug 2025`) & **Visiting Faculty (CS)** — *Bharati Vidyapeeth’s Yashwantrao Mohite College* (`Jun 2022 – Aug 2025`).
-- **Technical & Cloud Support Engineer** — *FORSTU.CO* (`Oct 2022 – Apr 2023`) & **Senior Teacher (ICSE Computer Applications)** — *Kline Memorial School of UBS* (`Sep 2025 – Jan 2026`).
-- **Credentials:** `UGC-NET Qualified (CS, Dec 2024 · 76.66 Percentile)` · `AWS Certified Cloud Practitioner` · `Google IT Support Professional Certificate` · `M.Sc. CS (8.43 CGPA)` · `B.Sc. CS (7.85 CGPA)`.
-
----
-
-### Let's Build Together
-
-Available for **fixed-price engineering sprints**, **Maharashtra Bill 2026 + DPDP hospital/clinic websites**, **AI/LLM & security audits**, and **scientific ML research collaboration**.
+### Visual Tech Stack Dock
 
 <div align="center">
-  <a href="https://priyeshskulkarni.github.io/"><strong>priyeshskulkarni.github.io</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://priyeshskulkarni.github.io/assets/resume.pdf"><strong>Download Resume (PDF)</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:te.priyesh@gmail.com"><strong>te.priyesh@gmail.com</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/priyeshskulkarni/"><strong>LinkedIn</strong></a>
+  <p><strong>AI / ML, Scientific Computing &amp; Backend Languages</strong></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,pytorch,tensorflow,fastapi,nodejs,bash&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,java,ts,js,cpp,pytorch,tensorflow,fastapi,nodejs,bash&theme=light">
+    <img src="https://skillicons.dev/icons?i=py,java,ts,js,cpp,pytorch,tensorflow,fastapi,nodejs,bash&theme=dark" alt="AI/ML &amp; Backend Stack">
+  </picture>
+
+  <p><strong>Web, Mobile, Cloud Infrastructure &amp; DevOps</strong></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,kotlin,aws,azure,gcp,docker,kubernetes,terraform,githubactions,jenkins,postgres,sqlite,redis,linux&perline=9&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,kotlin,aws,azure,gcp,docker,kubernetes,terraform,githubactions,jenkins,postgres,sqlite,redis,linux&perline=9&theme=light">
+    <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,kotlin,aws,azure,gcp,docker,kubernetes,terraform,githubactions,jenkins,postgres,sqlite,redis,linux&perline=9&theme=dark" alt="Web, Cloud &amp; DevOps Stack">
+  </picture>
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=3">
+  <img alt="" src="./assets/divider-dark.svg?v=3" width="100%">
+</picture>
+
+### Live Engineering Telemetry &amp; Automated Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/telemetry-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/telemetry-light.svg">
+    <img alt="Live Engineering Telemetry HUD — Updated Daily via GitHub Actions" src="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/telemetry-dark.svg" width="100%">
+  </picture>
+
+  <br><br>
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-light.svg">
+    <img alt="Neon GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg?v=3">
+  <img alt="" src="./assets/divider-dark.svg?v=3" width="100%">
+</picture>
+
+### Interactive Deep Dives (Click to Expand)
+
+<details>
+  <summary><strong>Explore System Architectures (Interactive Mermaid Diagrams — Zoom &amp; Pan)</strong></summary>
+  <br>
+
+  **1. SevaTirth Polyclinic — Real-Time 2-Side Sync &amp; Compliance Architecture**
+  ```mermaid
+  flowchart LR
+    P["Patient Portal<br/>EN / मराठी / हिंदी · WCAG AA"] -->|DPDP Consent + OPD Slot| S[("Unified Clinic Store<br/>Rates · Doctors · Queue")]
+    S -->|Live Token &amp; Status| R["Reception Desk<br/>Walk-In &amp; Clause 11 Billing"]
+    R -->|Call Next Token| D["Doctor Consultation Window<br/>Vitals · Diagnosis · A4 Rx"]
+    D -->|Offline ISO-18004 QR| V["Public Doctor &amp; Rate<br/>Verification Standee"]
+  ```
+
+  **2. `shipcheck` — Zero-Dependency Static Security &amp; AI-Code Audit Pipeline**
+  ```mermaid
+  flowchart LR
+    IN["Local Folder or<br/>GitHub Repo URL"] --> SC["File &amp; AST Scanner<br/>(Python Stdlib Only)"]
+    SC --> R1["Secrets Engine<br/>API Keys &amp; Tokens"]
+    SC --> R2["Code Safety<br/>eval/exec · shell=True"]
+    SC --> R3["AI Guardrails<br/>Prompt Injection · JSON"]
+    SC --> R4["Ops Hygiene<br/>Docker · CI · Lockfiles"]
+    R1 & R2 & R3 & R4 --> OUT["0–100 Readiness Score<br/>CLI + HTML + Markdown"]
+  ```
+</details>
+
+<details>
+  <summary><strong>Full Career, Research &amp; Academic Timeline (2022 – Present)</strong></summary>
+  <br>
+
+  | Period | Role &amp; Organization | Key Focus |
+  | :--- | :--- | :--- |
+  | **Feb 2026 – Present** | **Junior Research Fellow (JRF) &amp; Ph.D. Scholar (CS)** — *MIT World Peace University (MIT-WPU), Pune* | Scientific ML &amp; multiphysics-informed modelling (drilling rheology, CCS, porous media, energy systems); CS lectures &amp; programming labs |
+  | **Sep 2025 – Jan 2026** | **Senior Teacher — Computer Applications (ICSE)** — *Kline Memorial School of UBS* | ~19 hrs/wk to ~380 Classes IX–X students (Python, Java, programming fundamentals, robotics, assessments) |
+  | **May 2023 – Jul 2025** | **DevOps Engineer (Part-Time)** — *Nexidex Info-Designs Pvt. Ltd.* | GitHub Actions &amp; Jenkins CI/CD, Docker, Kubernetes, AWS, Terraform, Ansible, Prometheus &amp; Grafana |
+  | **Jun 2023 – Aug 2025** | **Assistant Professor (AI &amp; ML) &amp; IT Support** — *MIT-WPU, Dept. of Petroleum Engineering* | University AI/ML teaching applied to petroleum engineering + departmental AWS, Azure &amp; GCP infrastructure |
+  | **Jun 2022 – Aug 2025** | **Visiting Faculty — Computer Science** — *Bharati Vidyapeeth’s Yashwantrao Mohite College* | C, C++, Java, Python, SQL, DSA, OS, DBMS, CN, AI/ML, Cloud Computing &amp; Android labs |
+  | **Oct 2022 – Apr 2023** | **Technical &amp; Cloud Support Engineer** — *FORSTU.CO* | AWS cloud troubleshooting, deployment configurations &amp; client incident resolution |
+
+  **Education &amp; Verified Credentials:**
+  - **Ph.D. Computer Science (Pursuing)** — MIT World Peace University, Pune (`Feb 2026 – Present`)
+  - **M.Sc. Computer Science** — Bharati Vidyapeeth University, Pune (`CGPA: 8.43 / 10`, `2023`)
+  - **B.Sc. Computer Science** — University of Mumbai (`CGPA: 7.85 / 10`, `2021`)
+  - **UGC-NET Qualified (Computer Science &amp; Applications)** — Dec 2024 (`76.66 Percentile`) · **AWS Certified Cloud Practitioner** · **Google IT Support Professional Certificate**
+</details>
+
+<details>
+  <summary><strong>Work With Me — Fixed-Price Engineering Sprints &amp; Research Collaboration</strong></summary>
+  <br>
+
+  - **Maharashtra Hospital &amp; Clinic Compliance Websites (Bill 2026 + DPDP Act 2023):** Trilingual (`EN / मराठी / हिंदी`) Patient + Staff/Doctor suites with Clause 11 HTML rate schedules, bill estimator, NMC/MMC QR badges, and fast static HTTPS hosting. Preview live at https://priyeshskulkarni.github.io/sevatirth/.
+  - **AI, Voice &amp; Backend Production Sprints:** Hardening AI/LLM prototypes, static security audits (`shipcheck`), FastAPI/TypeScript services, Twilio Voice AI workflows, and Docker/AWS CI/CD pipelines.
+  - **Scientific ML &amp; Academic Research Collaboration:** Physics-informed ML, drilling rheology, energy analytics, and reproducible computational workflows (`ORCID: 0009-0008-4571-3844`).
+  - **Direct Contact:** [te.priyesh@gmail.com](mailto:te.priyesh@gmail.com) · [Portfolio](https://priyeshskulkarni.github.io/) · [ATS Resume PDF](https://priyeshskulkarni.github.io/assets/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/priyeshskulkarni/)
+</details>
+
+<br>
+
+<div align="center">
+  <a href="https://priyeshskulkarni.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg?v=3">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=3">
+      <img alt="Ship Production-Ready AI, Energy and Healthcare Systems" src="./assets/footer-dark.svg?v=3" width="100%">
+    </picture>
+  </a>
 </div>
