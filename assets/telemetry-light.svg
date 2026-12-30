@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="202" viewBox="0 0 900 202" role="img" aria-label="Live Engineering Telemetry HUD — Uptime, Active Repositories &amp; Languages">
+  <rect x="0.75" y="0.75" width="898.5" height="200.5" rx="14" fill="#FAF9F5" stroke="#DDD8CE" stroke-width="1.4"/>
+  <rect x="18" y="1.5" width="864" height="3" rx="1.5" fill="#C96442"/>
+
+  <text x="22" y="27" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">LIVE TELEMETRY HUD · AUTOMATED VIA GITHUB ACTIONS</text>
+  <text x="878" y="27" text-anchor="end" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PUBLIC REPOS: 16  |  SYNC: 2026-12-30 05:33 UTC</text>
+
+  <g transform="translate(18, 38)">
+    <rect width="264" height="148" rx="10" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.1"/>
+    <text x="16" y="26" fill="#3D825D" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.9">PRODUCTION ENDPOINTS</text>
+    <line x1="16" y1="36" x2="248" y2="36" stroke="#EAE5DC" stroke-width="1"/>
+    <circle cx="22" cy="58" r="4" fill="#3D825D"/><text x="34" y="62" fill="#1C1B19" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Portfolio Home</text><text x="246" y="62" text-anchor="end" fill="#3D825D" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">HTTP 200 · 419ms</text><line x1="16" y1="75" x2="246" y2="75" stroke="#EAE5DC" stroke-width="1"/><circle cx="22" cy="94" r="4" fill="#3D825D"/><text x="34" y="98" fill="#1C1B19" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">SevaTirth 2-Side</text><text x="246" y="98" text-anchor="end" fill="#3D825D" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">HTTP 200 · 388ms</text><line x1="16" y1="111" x2="246" y2="111" stroke="#EAE5DC" stroke-width="1"/><circle cx="22" cy="130" r="4" fill="#3D825D"/><text x="34" y="134" fill="#1C1B19" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">ATS Resume PDF</text><text x="246" y="134" text-anchor="end" fill="#3D825D" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700">HTTP 200 · 380ms</text><line x1="16" y1="147" x2="246" y2="147" stroke="#EAE5DC" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(300, 38)">
+    <rect width="252" height="148" rx="10" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.1"/>
+    <text x="16" y="26" fill="#5B6FA8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.9">PRIMARY REPO LANGUAGES</text>
+    <line x1="16" y1="36" x2="236" y2="36" stroke="#EAE5DC" stroke-width="1"/>
+    <text x="16" y="58" fill="#42403B" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">Python</text><text x="234" y="58" text-anchor="end" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5">14 repos (93%)</text><rect x="16" y="64" width="218" height="6" rx="3" fill="#EAE5DC"/><rect x="16" y="64" width="203" height="6" rx="3" fill="#C96442"/><text x="16" y="88" fill="#42403B" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600">JavaScript</text><text x="234" y="88" text-anchor="end" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5">1 repo (7%)</text><rect x="16" y="94" width="218" height="6" rx="3" fill="#EAE5DC"/><rect x="16" y="94" width="14" height="6" rx="3" fill="#3D825D"/>
+  </g>
+
+  <g transform="translate(570, 38)">
+    <rect width="312" height="148" rx="10" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.1"/>
+    <text x="16" y="26" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.9">RECENTLY SHIPPED SYSTEMS</text>
+    <line x1="16" y1="36" x2="296" y2="36" stroke="#EAE5DC" stroke-width="1"/>
+    <text x="16" y="58" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="10.6" font-weight="700">▸ Revenue-OS</text><text x="16" y="82" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="10.6" font-weight="700">▸ voice-receptionist-ai</text><text x="16" y="106" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="10.6" font-weight="700">▸ NEXUS-AgentOps</text><text x="16" y="130" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="10.6" font-weight="700">▸ research-and-engineering-log</text>
+  </g>
+</svg>

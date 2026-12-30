@@ -1,111 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="246" viewBox="0 0 900 246" role="img" aria-label="Priyesh Shailesh Kulkarni — AI/ML, Full-Stack &amp; Cloud/DevOps Engineer, Ph.D. Scholar (CS)">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="318" viewBox="0 0 900 318" role="img" aria-label="Priyesh Shailesh Kulkarni — Claude Code Styled AI &amp; Agentic Systems Profile">
   <style>
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.85); }
-    }
-    @keyframes laserSlide {
-      0% { transform: translateX(-220px); opacity: 0.3; }
-      50% { transform: translateX(420px); opacity: 1; }
-      100% { transform: translateX(920px); opacity: 0.3; }
-    }
-    @keyframes dashFlow {
-      0% { stroke-dashoffset: 48; }
-      100% { stroke-dashoffset: 0; }
-    }
-    @keyframes role1 { 0%, 21% { opacity: 1; } 25%, 96% { opacity: 0; } 100% { opacity: 1; } }
-    @keyframes role2 { 0%, 24% { opacity: 0; } 27%, 46% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes role3 { 0%, 49% { opacity: 0; } 52%, 71% { opacity: 1; } 75%, 100% { opacity: 0; } }
-    @keyframes role4 { 0%, 74% { opacity: 0; } 77%, 95% { opacity: 1; } 100% { opacity: 0; } }
-    .pulse { animation: pulseDot 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .laser { animation: laserSlide 5.5s ease-in-out infinite; }
-    .wave-dash { stroke-dasharray: 6 6; animation: dashFlow 2.2s linear infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes floatBot { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes sparkPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes role1 { 0%, 22% { opacity: 1; } 25%, 97% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes role2 { 0%, 24% { opacity: 0; } 27%, 47% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes role3 { 0%, 49% { opacity: 0; } 52%, 72% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes role4 { 0%, 74% { opacity: 0; } 77%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .bot-bob { animation: floatBot 2.8s ease-in-out infinite; }
+    .sparkle-pulse { animation: sparkPulse 1.8s ease-in-out infinite; }
     .r1 { animation: role1 14s ease-in-out infinite; }
     .r2 { animation: role2 14s ease-in-out infinite; opacity: 0; }
     .r3 { animation: role3 14s ease-in-out infinite; opacity: 0; }
     .r4 { animation: role4 14s ease-in-out infinite; opacity: 0; }
   </style>
 
-  <!-- Base Obsidian / Slate Surface -->
-  <rect x="0.75" y="0.75" width="898.5" height="244.5" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Claude Code Outer Terminal Window -->
+  <rect x="0.75" y="0.75" width="898.5" height="316.5" rx="14" fill="#FAF9F5" stroke="#DDD8CE" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="897" height="34" rx="12" fill="#EFECE5"/>
+  <line x1="1" y1="35" x2="899" y2="35" stroke="#DDD8CE" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5.5" fill="#E06C5A"/>
+  <circle cx="40" cy="18" r="5.5" fill="#E5B85B"/>
+  <circle cx="58" cy="18" r="5.5" fill="#5DA37E"/>
+  <text x="450" y="22" text-anchor="middle" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600">priyesh@nexus-ai  —  claude-code · agentic-systems-workspace</text>
 
-  <!-- Top Neon Rail + Animated Cyan-Violet Laser Sweep -->
-  <rect x="18" y="1.5" width="288" height="3.5" rx="1.75" fill="#0284C7"/>
-  <rect x="306" y="1.5" width="288" height="3.5" rx="1.75" fill="#7C3AED"/>
-  <rect x="594" y="1.5" width="288" height="3.5" rx="1.75" fill="#059669"/>
-  <rect class="laser" x="0" y="1.5" width="160" height="3.5" rx="1.75" fill="#FFFFFF" fill-opacity="0.65"/>
+  <!-- Inner Dashed Terracotta TUI Frame (exact Claude Code v2.0 layout) -->
+  <rect x="20" y="52" width="860" height="214" rx="10" fill="#FFFFFF" stroke="#C96442" stroke-width="1.35" stroke-dasharray="4 3"/>
 
-  <!-- Subtle Cyber Grid -->
-  <g stroke="#0284C7" stroke-opacity="0.065" stroke-width="1">
-    <line x1="16" y1="60" x2="884" y2="60"/>
-    <line x1="16" y1="122" x2="884" y2="122"/>
-    <line x1="16" y1="184" x2="884" y2="184"/>
-    <line x1="150" y1="14" x2="150" y2="232"/>
-    <line x1="300" y1="14" x2="300" y2="232"/>
-    <line x1="450" y1="14" x2="450" y2="232"/>
-    <line x1="600" y1="14" x2="600" y2="232"/>
+  <!-- Frame Title Cutout -->
+  <rect x="38" y="42" width="334" height="20" rx="4" fill="#FAF9F5"/>
+  <text x="48" y="56" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700">Priyesh Kulkarni</text>
+  <text x="176" y="56" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">v2.6 · Agentic AI</text>
+
+  <!-- Center Vertical Divider -->
+  <line x1="364" y1="68" x2="364" y2="252" stroke="#C96442" stroke-opacity="0.55" stroke-width="1.1" stroke-dasharray="3 3"/>
+
+  <!-- LEFT PANE: Welcome + Animated Claw'd Mascot + Rotating Roles -->
+  <text x="192" y="88" text-anchor="middle" fill="#1C1B19" font-family="'Cascadia Code', Consolas, monospace" font-size="15.5" font-weight="700">Welcome to Priyesh's Lab!</text>
+  <g class="bot-bob"><g transform="translate(112,108) scale(1.35)"><rect x="8" y="8" width="32" height="20" fill="#C96442"/><rect x="2" y="14" width="6" height="8" fill="#C96442"/><rect x="40" y="14" width="6" height="8" fill="#C96442"/><rect x="10" y="28" width="4" height="8" fill="#C96442"/><rect x="18" y="28" width="4" height="8" fill="#C96442"/><rect x="26" y="28" width="4" height="8" fill="#C96442"/><rect x="34" y="28" width="4" height="8" fill="#C96442"/><rect x="14" y="14" width="4.5" height="6.5" fill="#1C1B19"/><rect x="29.5" y="14" width="4.5" height="6.5" fill="#1C1B19"/><g class="sparkle-pulse" fill="#1E88E5"><rect x="18" y="-10" width="4" height="12"/><rect x="14" y="-6" width="12" height="4"/><rect x="34" y="-8" width="3" height="9"/><rect x="31" y="-5" width="9" height="3"/><rect x="28" y="1" width="3" height="3"/></g></g></g>
+
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" text-anchor="middle">
+    <text class="r1" x="192" y="188" fill="#C96442">Agentic AI &amp; Multi-Agent Architect</text>
+    <text class="r2" x="192" y="188" fill="#3D825D" opacity="0">Microsoft Foundry · Copilot Studio · MCP</text>
+    <text class="r3" x="192" y="188" fill="#5B6FA8" opacity="0">Full-Stack · Cloud/DevOps · AI Security</text>
+    <text class="r4" x="192" y="188" fill="#B57B34" opacity="0">Ph.D. Scholar &amp; JRF (CS) · MIT-WPU Pune</text>
   </g>
 
-  <!-- Dual Ambient Neon Halos -->
-  <circle cx="760" cy="95" r="108" fill="#7C3AED" fill-opacity="0.09"/>
-  <circle cx="705" cy="150" r="82" fill="#0284C7" fill-opacity="0.07"/>
+  <text x="192" y="210" text-anchor="middle" fill="#42403B" font-family="'Cascadia Code', Consolas, monospace" font-size="10.8">Ph.D. (CS) · UGC-NET · AWS Certified</text>
+  <text x="192" y="229" text-anchor="middle" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="10.2">~/github/priyeshskulkarni · Pune, IN</text>
+  <text x="192" y="248" text-anchor="middle" fill="#3D825D" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">● Less hype. More production engineering.</text>
 
-  <!-- Right-Side Neon Telemetry HUD Card -->
-  <g transform="translate(626, 26)">
-    <rect x="0" y="0" width="240" height="194" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-    <circle cx="16" cy="17" r="3.6" fill="#0284C7"/>
-    <circle cx="28" cy="17" r="3.6" fill="#7C3AED"/>
-    <circle cx="40" cy="17" r="3.6" fill="#059669"/>
-    <text x="54" y="21" fill="#475569" font-family="'Segoe UI', -apple-system, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9">NEURAL HUD · LIVE</text>
-    <line x1="12" y1="30" x2="228" y2="30" stroke="#E2E8F0" stroke-width="1"/>
+  <!-- RIGHT PANE TOP: Recent Shipped Activity -->
+  <g transform="translate(384, 72)" font-family="'Cascadia Code', Consolas, monospace">
+    <text x="0" y="10" fill="#C96442" font-size="12" font-weight="700">Recent Shipped Systems</text>
+    <text x="0" y="31" fill="#726F67" font-size="10.8">live   </text>
+    <text x="64" y="31" fill="#1C1B19" font-size="11" font-weight="600">NEXUS-AgentOps</text>
+    <text x="180" y="31" fill="#42403B" font-size="10.5">LangGraph · MCP · HITL · Foundry</text>
 
-    <!-- Animated Dual Oscilloscope Waves -->
-    <path d="M 14 82 C 34 82, 42 46, 66 54 C 90 62, 96 96, 120 76 C 144 56, 154 40, 178 58 C 198 74, 210 48, 226 54" fill="none" stroke="#0284C7" stroke-width="2.2" stroke-linecap="round"/>
-    <path class="wave-dash" d="M 14 96 C 40 100, 52 70, 80 78 C 108 86, 118 106, 146 86 C 174 66, 194 82, 226 68" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round"/>
-    <circle class="pulse" cx="178" cy="58" r="9" fill="#0284C7" fill-opacity="0.22"/>
-    <circle cx="178" cy="58" r="3.8" fill="#0284C7"/>
-    <circle cx="120" cy="76" r="3.2" fill="#7C3AED"/>
+    <text x="0" y="51" fill="#726F67" font-size="10.8">live   </text>
+    <text x="64" y="51" fill="#1C1B19" font-size="11" font-weight="600">Revenue-OS</text>
+    <text x="180" y="51" fill="#42403B" font-size="10.5">9-Agent n8n DAG · shipcheck CRM</text>
 
-    <!-- Verified Credential Chips -->
-    <g transform="translate(14, 116)">
-      <rect x="0" y="0" width="102" height="24" rx="6" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
-      <text x="51" y="15.5" text-anchor="middle" fill="#0369A1" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">UGC-NET · CS</text>
-      <rect x="110" y="0" width="102" height="24" rx="6" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="1"/>
-      <text x="161" y="15.5" text-anchor="middle" fill="#0369A1" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="700">AWS Certified</text>
-      <rect x="0" y="32" width="212" height="26" rx="6" fill="#0284C7" stroke="#0284C7" stroke-width="1"/>
-      <text x="106" y="49" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="700">priyeshskulkarni.github.io ↗</text>
-    </g>
+    <text x="0" y="71" fill="#726F67" font-size="10.8">live   </text>
+    <text x="64" y="71" fill="#1C1B19" font-size="11" font-weight="600">voice-agent</text>
+    <text x="180" y="71" fill="#42403B" font-size="10.5">Twilio Relay · 96/96 Tests</text>
+
+    <text x="0" y="91" fill="#726F67" font-size="10.8">audit  </text>
+    <text x="64" y="91" fill="#1C1B19" font-size="11" font-weight="600">shipcheck</text>
+    <text x="180" y="91" fill="#42403B" font-size="10.5">Zero-Dep AI Security (100/100)</text>
+
+    <!-- Horizontal Separator -->
+    <line x1="0" y1="106" x2="474" y2="106" stroke="#C96442" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- RIGHT PANE BOTTOM: Slash Commands / Capabilities -->
+    <text x="0" y="126" fill="#C96442" font-size="12" font-weight="700">Available Capabilities</text>
+    <text x="0" y="146" fill="#1C1B19" font-size="10.8"><tspan fill="#3D825D" font-weight="700">/agents</tspan>    Multi-agent orchestration, MCP, HITL &amp; Agent 365</text>
+    <text x="0" y="164" fill="#1C1B19" font-size="10.8"><tspan fill="#5B6FA8" font-weight="700">/security</tspan>  Prompt-injection guardrails, RBAC &amp; AST auditing</text>
+    <text x="0" y="182" fill="#1C1B19" font-size="10.8"><tspan fill="#B57B34" font-weight="700">/research</tspan>  Physics-informed ML, drilling rheology &amp; healthcare</text>
   </g>
 
-  <!-- Left-Side Editorial Hero + Animated Role Switcher -->
-  <g transform="translate(36, 30)">
-    <rect x="0" y="0" width="256" height="24" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1"/>
-    <circle class="pulse" cx="15" cy="12" r="4" fill="#059669"/>
-    <text x="27" y="15.5" fill="#047857" font-family="'Segoe UI', sans-serif" font-size="9.8" font-weight="700" letter-spacing="0.9">ONLINE · PUNE, INDIA · REMOTE GLOBAL</text>
-
-    <text x="0" y="66" fill="#0F172A" font-family="'Segoe UI', -apple-system, sans-serif" font-size="33" font-weight="700" letter-spacing="0.2">Priyesh Shailesh Kulkarni</text>
-
-    <!-- CSS Animated Rotating Role Banner (inline opacity="0" ensures clean static fallback) -->
-    <g transform="translate(0, 96)" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5" font-weight="700">
-      <text class="r1" x="0" y="0" fill="#0284C7">▸ AI / ML &amp; Scientific Computing Engineer</text>
-      <text class="r2" x="0" y="0" fill="#7C3AED" opacity="0">▸ Full-Stack &amp; Cloud / DevOps Architect</text>
-      <text class="r3" x="0" y="0" fill="#059669" opacity="0">▸ Healthcare Compliance Web Builder (MH Bill 2026)</text>
-      <text class="r4" x="0" y="0" fill="#0284C7" opacity="0">▸ Ph.D. Scholar &amp; JRF (CS) · MIT-WPU Pune</text>
-    </g>
-
-    <text x="0" y="126" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="12.8">Engineering production AI &amp; voice systems, static security auditors,</text>
-    <text x="0" y="146" fill="#334155" font-family="'Segoe UI', sans-serif" font-size="12.8">physics-informed energy ML, and trilingual DPDP healthcare suites.</text>
-
-    <!-- Bottom Neon Spec Strip -->
-    <g transform="translate(0, 168)">
-      <rect x="0" y="0" width="144" height="24" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
-      <text x="72" y="15.5" text-anchor="middle" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">MIT-WPU Ph.D. JRF</text>
-
-      <rect x="154" y="0" width="166" height="24" rx="6" fill="#F0F9FF" stroke="#7C3AED" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="237" y="15.5" text-anchor="middle" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">4+ Yrs Industry &amp; Teaching</text>
-
-      <rect x="330" y="0" width="128" height="24" rx="6" fill="#F0F9FF" stroke="#059669" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="394" y="15.5" text-anchor="middle" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="10" font-weight="600">EN · MR · HI Fluent</text>
-    </g>
-  </g>
+  <!-- Bottom Interactive Prompt Input Strip -->
+  <line x1="16" y1="280" x2="884" y2="280" stroke="#DDD8CE" stroke-width="1"/>
+  <text x="24" y="302" fill="#C96442" font-family="'Cascadia Code', Consolas, monospace" font-size="13" font-weight="700">&gt;</text>
+  <rect class="cursor" x="40" y="289" width="8.5" height="16" rx="1.5" fill="#C96442"/>
+  <text x="55" y="302" fill="#726F67" font-family="'Cascadia Code', Consolas, monospace" font-size="12">Try "inspect NEXUS-AgentOps, run Revenue-OS, or audit any repo with shipcheck"</text>
+  <text x="876" y="302" text-anchor="end" fill="#3D825D" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600">priyeshskulkarni.github.io ↗</text>
 </svg>

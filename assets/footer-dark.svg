@@ -1,17 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" role="img" aria-label="Ship production-ready AI, Energy and Healthcare systems — Priyesh Kulkarni">
-  <style>
-    @keyframes drift1 { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(-28px); } }
-    @keyframes drift2 { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(28px); } }
-    .w1 { animation: drift1 7s ease-in-out infinite; }
-    .w2 { animation: drift2 9s ease-in-out infinite; }
-  </style>
-  <rect x="0.75" y="0.75" width="898.5" height="104.5" rx="14" fill="#050914" stroke="#1E3A5F" stroke-width="1.4"/>
-  <path class="w1" d="M -30 78 Q 110 48, 250 76 T 530 76 T 810 76 T 960 76 L 960 105 L -30 105 Z" fill="#00F5FF" fill-opacity="0.10"/>
-  <path class="w2" d="M -30 84 Q 140 58, 290 82 T 600 82 T 940 82 L 940 105 L -30 105 Z" fill="#A855F7" fill-opacity="0.11"/>
-  <rect x="18" y="101.5" width="288" height="3" rx="1.5" fill="#00F5FF"/>
-  <rect x="306" y="101.5" width="288" height="3" rx="1.5" fill="#A855F7"/>
-  <rect x="594" y="101.5" width="288" height="3" rx="1.5" fill="#10B981"/>
-
-  <text x="450" y="42" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">SHIP PRODUCTION-READY AI, ENERGY &amp; HEALTHCARE SYSTEMS</text>
-  <text x="450" y="66" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="600">priyeshskulkarni.github.io   ·   sevatirth/   ·   te.priyesh@gmail.com   ·   Pune, India (Remote Global)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="82" viewBox="0 0 900 82" role="img" aria-label="Build Production-Ready Agentic AI, Security &amp; Scientific Systems">
+  <rect x="0.75" y="0.75" width="898.5" height="80.5" rx="12" fill="#191817" stroke="#3A3834" stroke-width="1.3"/>
+  <rect x="18" y="1.5" width="864" height="3" rx="1.5" fill="#D97757"/>
+  <g transform="translate(28,22) scale(0.9)"><rect x="8" y="8" width="32" height="20" fill="#D97757"/><rect x="2" y="14" width="6" height="8" fill="#D97757"/><rect x="40" y="14" width="6" height="8" fill="#D97757"/><rect x="10" y="28" width="4" height="8" fill="#D97757"/><rect x="18" y="28" width="4" height="8" fill="#D97757"/><rect x="26" y="28" width="4" height="8" fill="#D97757"/><rect x="34" y="28" width="4" height="8" fill="#D97757"/><polyline points="14,14 19,17 14,20" fill="none" stroke="#191817" stroke-width="2.4" stroke-linecap="square"/><polyline points="34,14 29,17 34,20" fill="none" stroke="#191817" stroke-width="2.4" stroke-linecap="square"/></g>
+  <text x="450" y="37" text-anchor="middle" fill="#F2F1EC" font-family="'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700">Less hype. More production multi-agent &amp; AI systems.</text>
+  <text x="450" y="59" text-anchor="middle" fill="#8C8981" font-family="'Cascadia Code', Consolas, monospace" font-size="11">te.priyesh@gmail.com  ·  priyeshskulkarni.github.io  ·  Pune, India (Remote Global)</text>
+  <g transform="translate(824,22) scale(0.9)"><rect x="8" y="8" width="32" height="20" fill="#D97757"/><rect x="0" y="0" width="8" height="12" fill="#D97757"/><rect x="40" y="0" width="8" height="12" fill="#D97757"/><rect x="10" y="28" width="4" height="8" fill="#D97757"/><rect x="18" y="28" width="4" height="8" fill="#D97757"/><rect x="26" y="28" width="4" height="8" fill="#D97757"/><rect x="34" y="28" width="4" height="8" fill="#D97757"/><rect x="14" y="14" width="4.5" height="6.5" fill="#191817"/><rect x="29.5" y="14" width="4.5" height="6.5" fill="#191817"/></g>
 </svg>
