@@ -89,11 +89,11 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://priyeshskulkarni.github.io/">
-        <img src="./assets/preview-portfolio.png" alt="Priyesh Kulkarni Engineering Portfolio and Ask Nova" width="100%">
+        <img src="./assets/preview-portfolio.png?v=5" alt="Priyesh Kulkarni Simplified Claude-Themed Portfolio Preview" width="100%">
       </a>
       <br>
-      <strong><a href="https://priyeshskulkarni.github.io/">Engineering Portfolio &amp; Trilingual Ask Nova</a></strong><br>
-      <sub><code>Strict CSP</code> · <code>WebP Lazy Load</code> · <code>View Transitions</code> · <code>Interactive Voice &amp; ROP Sandboxes</code></sub><br>
+      <strong><a href="https://priyeshskulkarni.github.io/">Engineering Portfolio — Simplified Claude UI</a></strong><br>
+      <sub><code>Warm Charcoal / Parchment</code> · <code>4-Link Nav</code> · <code>Quick Jump</code> · <code>Filterable Showcase</code> · <code>Ask AI</code></sub><br>
       <a href="https://priyeshskulkarni.github.io/">Visit Website</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/assets/resume.pdf">ATS Resume PDF</a>
     </td>
   </tr>
@@ -139,9 +139,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/claude-pacman-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/claude-pacman-light.svg?v=4">
-    <img alt="Claude Code Arcade — Animated Contribution Pac-Man" src="./assets/claude-pacman-dark.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/claude-pacman-dark.svg?v=5">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyeshskulkarni/priyeshskulkarni/output/claude-pacman-light.svg?v=5">
+    <img alt="Claude Code Arcade — Animated Contribution Pac-Man" src="./assets/claude-pacman-dark.svg?v=5" width="100%">
   </picture>
 
   <br><br>

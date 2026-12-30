@@ -139,7 +139,7 @@ def render_claude_pacman(dark: bool, grid: list[list[int]], total_contribs: int)
         ramps = ["#E7E2D8", "#F1C9B8", "#E69E83", "#D97757", "#B54D2C"]
         eye = "#1C1B19"
 
-    dur = 26.0
+    dur = 52.0
     path_d, arrival = _build_serpentine_path()
 
     # Build grid tiles + timed chomp animation when Claude Pac-Man passes each tile!
@@ -188,9 +188,9 @@ def render_claude_pacman(dark: bool, grid: list[list[int]], total_contribs: int)
         f'<rect x="-6" y="4" width="3" height="4" fill="{terra}"/>'
         f'<rect x="-1.5" y="4" width="3" height="4" fill="{terra}"/>'
         f'<rect x="3" y="4" width="3" height="4" fill="{terra}"/>'
-        # Chomping mouth wedge animation on right side
+        # Chomping mouth wedge animation on right side (calm 0.5x speed)
         f'<polygon points="1,-1 10,-6 10,4" fill="{bg}">'
-        f'<animate attributeName="opacity" dur="0.32s" repeatCount="indefinite" values="0;1;0"/>'
+        f'<animate attributeName="opacity" dur="0.58s" repeatCount="indefinite" values="0;1;0"/>'
         f"</polygon>"
         # Crisp pixel eyes
         f'<rect x="-4.5" y="-4" width="2.4" height="3.2" fill="{eye}"/>'
@@ -200,9 +200,9 @@ def render_claude_pacman(dark: bool, grid: list[list[int]], total_contribs: int)
 
     # Three cute pixel Ghosts trailing / patrolling behind along offset serpentine phases
     ghost_defs = [
-        (slate, "-3.2s"),
-        (sage, "-6.8s"),
-        (amber, "-10.4s"),
+        (slate, "-6.4s"),
+        (sage, "-13.6s"),
+        (amber, "-20.8s"),
     ]
     ghosts_svg: list[str] = []
     for g_col, begin_offset in ghost_defs:
