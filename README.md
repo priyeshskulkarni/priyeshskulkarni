@@ -89,11 +89,11 @@
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://priyeshskulkarni.github.io/">
-        <img src="./assets/preview-portfolio.png?v=5" alt="Priyesh Kulkarni Simplified Claude-Themed Portfolio Preview" width="100%">
+        <img src="./assets/preview-portfolio.png?v=6" alt="Priyesh Kulkarni Engineering Portfolio and Ask Nova" width="100%">
       </a>
       <br>
-      <strong><a href="https://priyeshskulkarni.github.io/">Engineering Portfolio — Simplified Claude UI</a></strong><br>
-      <sub><code>Warm Charcoal / Parchment</code> · <code>4-Link Nav</code> · <code>Quick Jump</code> · <code>Filterable Showcase</code> · <code>Ask AI</code></sub><br>
+      <strong><a href="https://priyeshskulkarni.github.io/">Engineering Portfolio &amp; Trilingual Ask Nova</a></strong><br>
+      <sub><code>Strict CSP</code> · <code>WebP Lazy Load</code> · <code>View Transitions</code> · <code>Interactive Voice &amp; ROP Sandboxes</code></sub><br>
       <a href="https://priyeshskulkarni.github.io/">Visit Website</a> &nbsp;·&nbsp; <a href="https://priyeshskulkarni.github.io/assets/resume.pdf">ATS Resume PDF</a>
     </td>
   </tr>
